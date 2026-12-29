@@ -1,0 +1,17 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+dataset/raw/
+models/
+outputs/
+
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.safetensors
+
+.env
+.streamlit/secrets.toml
