@@ -15,3 +15,5 @@ outputs/
 
 .env
 .streamlit/secrets.toml
+
+app_backup.py
